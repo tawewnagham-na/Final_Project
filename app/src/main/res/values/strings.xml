@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Final_Project</string>
+    <string name="back">Back</string>
+    <string name="register">Register</string>
+    <string name="username">Username</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="student">Student</string>
+    <string name="admin">Admin</string>
+    <string name="registerbtn">Register</string>
+    <string name="student1">Student</string>
+    <string name="view_book_by_category">View Book By category</string>
+    <string name="borrow_books">Borrow Books</string>
+    <string name="search_books">Search Books</string>
+    <string name="profile">Profile</string>
+    <string name="student_home">Student home</string>
+    <string name="view_books_by_author">View Books By Author</string>
+    <string name="student_home1">Student Home</string>
+    <string name="welcome_dr_mahmoud">Welcome Dr Mahmoud</string>
+    <string name="manage_book">Manage Book</string>
+    <string name="manage_authors">Manage Authors</string>
+    <string name="borrowed_books_list">Borrowed Books List</string>
+</resources>

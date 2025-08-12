@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".AdminHome_activity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="@string/welcome_dr_mahmoud"
+        android:textColor="#025D07"
+        android:textSize="30sp"
+        />
+
+
+    <Button
+        android:id="@+id/btnManageBook"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="16dp"
+        android:background="#529504"
+        android:paddingStart="20dp"
+        android:text="@string/manage_book" />
+
+    <Button
+        android:id="@+id/btnManageAuthors"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:background="#529504"
+        android:paddingStart="20dp"
+        android:text="@string/manage_authors"
+
+        />
+
+    <Button
+        android:id="@+id/btnBorrowedList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#529504"
+        android:paddingStart="20dp"
+        android:text="@string/borrowed_books_list" />
+
+    <Button
+        android:id="@+id/Logout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="16dp"
+        android:background="#DB0101"
+        android:paddingStart="20dp"
+        android:text="Log out "
+
+        />
+
+</LinearLayout>

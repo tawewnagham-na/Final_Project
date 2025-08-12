@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    tools:context=".StudentHome_activity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello Student "
+        android:textSize="30sp"
+        android:textColor="#025D07"/>
+
+    <Button
+        android:id="@+id/btnViewBookByCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/view_book_by_category"
+        android:paddingStart="20dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:background="#529504"
+        android:layout_marginBottom="16dp"
+        />
+
+    <Button
+        android:id="@+id/btnViewBookByAuthor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:layout_marginBottom="16dp"
+        android:paddingStart="20dp"
+        android:background="#529504"
+        android:text="@string/view_books_by_author" />
+
+    <Button
+        android:id="@+id/btnBorrowBook"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/borrow_books"
+        android:paddingStart="20dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:layout_marginBottom="16dp"
+        android:background="#529504"
+        />
+
+    <Button
+        android:id="@+id/btnSearchBook"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/search_books"
+        android:layout_marginBottom="16dp"
+        android:paddingStart="20dp"
+        android:layout_marginStart="5dp"
+        android:background="#529504"
+        android:layout_marginEnd="5dp"
+
+        />
+
+    <Button
+        android:id="@+id/btnProfile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/profile"
+        android:paddingStart="20dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:background="#529504"
+        />
+    <Button
+        android:id="@+id/logout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Log out "
+        android:paddingStart="20dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:layout_marginTop="10dp"
+        android:background="#DB0101"
+        />
+</LinearLayout>
